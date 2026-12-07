@@ -1,4 +1,9 @@
 {
+"functions": {
+    "main.py": {
+    "includeFiles": "index.html"
+    }
+},
 "rewrites": [
     { "source": "/(.*)", "destination": "/main" }
 ]

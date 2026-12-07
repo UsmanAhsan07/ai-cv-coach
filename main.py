@@ -14,6 +14,10 @@ from rag_service import process_cv_pdf, save_report_to_db, supabase
 app = FastAPI(title="AI CV Screener & Interview Coach")
 INDEX_HTML = Path(__file__).resolve().parent / "index.html"
 
+from pathlib import Path
+from fastapi.responses import FileResponse
+
+INDEX_HTML = Path(__file__).resolve().parent / "index.html"
 
 @app.get("/")
 def serve_frontend() -> FileResponse:
